@@ -1,6 +1,7 @@
 ﻿//using C__Visual_Studio.Lessons.Bai_10_OOP;
 //using C__Visual_Studio.Lessons.Bai_9_Method;
-using C__Visual_Studio.Lessons.Bai_11_QuanLySinhVien;
+//using C__Visual_Studio.Lessons.Bai_11_QuanLySinhVien;
+using C__Visual_Studio.Lessons.BaI_12_QuanLyNhanVien;
 using System;
 class Program
 {
@@ -22,6 +23,9 @@ class Program
          Mỗi sinh viên có mã số, họ tên, năm sinh và điểm 3 môn: Toán, Lý, Hóa
         Hệ thống cần có khả năng tính điểm trung bình, xếp loại học lực và hiển thị 
         thông tin chi tiết của sinh viên */
-        Bai11.Run();
+        //Bai11.Run();
+
+        // Bài 12: Quản lí nhân viên
+        Bai12.Run();
     }
 }
