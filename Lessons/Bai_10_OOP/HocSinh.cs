@@ -10,12 +10,43 @@ namespace C__Visual_Studio.Lessons.Bai_10_OOP
         private String hoTen;
         private int tuoi;
         private double diemTB;
+        // Encapsulation (đóng gói) là nguyên lý che giấu dữ liệu bên trong class
+        // và chỉ cho phép truy cập thông qua các phương thức được định nghĩa
+        public String HoTen
+        {
+            get;
+            set;
+        }
+        public int Tuoi
+        {
+            get { return tuoi; }
+            set
+            {
+                if(value > 0 && value <= 100)
+                {
+                    tuoi = value;
+                }
+            }
+        }
+        public double DiemTB
+        {
+            get { return diemTB; }
+            set
+            {
+                if(value >= 0 && value <= 10)
+                {
+                    diemTB = value;
+                }
+            }
+        }
+
+
         // Properties ( thuộc tính ) 
         // cung cấp cách thức linh hoạt để đọc,
         // ghi hoặc tính toán giá trị của các Trường riêng tư
-        public String HoTen;
+        /*public String HoTen;
         public int Tuoi;
-        public double DiemTB;
+        public double DiemTB;*/
         public HocSinh()
         {
             HoTen = "No name";
@@ -52,6 +83,13 @@ namespace C__Visual_Studio.Lessons.Bai_10_OOP
             {
                 return "Yeu";
             }
+        }
+
+        // Method ToString: là phương thức được kế thừa từ class obj 
+        // được sử dụng để trả về chuỗi mô tả đối tượng
+        public override string ToString()
+        {
+            return $"Ho ten: {HoTen} | Tuoi: {Tuoi} | Diem trung binh: {DiemTB} | Xep loai: {xepLoai()}";
         }
     }
 }
