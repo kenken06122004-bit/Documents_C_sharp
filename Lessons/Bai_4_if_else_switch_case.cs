@@ -30,7 +30,7 @@ public class Bai4
             Console.WriteLine($"Nghiem cua phuong trinh {a}x + {b} = 0 la: {-b/2}");
         }
         Console.WriteLine("Nhan phim bat ki de thoat");
-        Console.ReadLine();*/
+        Console.ReadLine()!;*/
 
         // Cau lenh switch-case:
         int month, year, day;
