@@ -42,14 +42,14 @@ public class Bai4
         do
         {
             Console.Write("Nhap vao so thang: ");
-            month = int.Parse(Console.ReadLine());
+            month = int.Parse(Console.ReadLine()!);
             if (month <= 0 || month > 12)
             {
                 Console.WriteLine("Thanh khong hop le.");
             }
         } while (month < 1 || month > 12);
         Console.Write("Nhap vao so nam: ");
-        year = int.Parse(Console.ReadLine());
+        year = int.Parse(Console.ReadLine()!);
         switch (month)
         {
             case 1:
